@@ -3,6 +3,8 @@
 A small React web component that calculates the monthly EMI (Equated Monthly
 Installment), total interest, and total payable amount for a loan.
 
+**Live demo:** https://loan-emi-calculator-phi-six.vercel.app/
+
 ## Features
 
 - Inputs for loan amount (₹), annual interest rate (%), and tenure (months),
